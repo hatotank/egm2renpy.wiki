@@ -18,3 +18,12 @@
 **最近の主流？**
 
 1280×720 = 16:9
+
+
+***
+
+**Link**
+
+ノベルゲーム雑記
+
+http://freedom.x.fc2.com/tips/pcvn.html
